@@ -1,0 +1,439 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Seats</title>
+    <link rel="stylesheet" href="seat.css"/>
+</head>
+<body>
+    <div class="movie-contener">
+        <label>Pick A Movie</label>
+        <select id="movie">
+            <option value="150">Mithda Maheman</option>
+            <option value="250">Raado</option>
+            <option value="300">Thai Jase</option>
+            <option value="">Nadi DOsh</option>
+            <option value="">Pathan</option>
+            <option value="">Bramhastra</option>
+            <option value="">Tiger 3</option>
+            <option value="">War</option>
+            <option value="">Manikarnika</option>
+            <option value="">Jumanji</option>
+            <option value="">pani pat</option>
+            <option value="">Tanhaji</option>
+            <option value="">Keshri</option>
+            <option value="">Padmavati</option>
+            <option value="">Lord Of Elvish</option>
+            <option value="">JOurney Of Forbiden Walley</option>
+            <option value="">MOnstor of War</option>
+            <option value="">Thriller</option>
+            <option value="">The Girl ON The Train</option>
+            <option value="">The Walk</option>
+            <option value="">The Movie House</option>
+            <option value="">The Calling</option>
+            <option value="">Kabir Singh</option>
+            <option value="">Kalki</option>
+            <option value="">kantra</option>
+            <option value="">kgf</option>
+            <option value="">lagan</option>
+            <option value="">Pk</option>
+            <option value="">Munna Michel</option>
+            <option value="">marjawan</option>
+            <option value="">Mufasa</option>
+            <option value="">Rabata</option>
+            <option value="">Raees</option>
+            <option value="">ramleela</option>
+            <option value="">uri</option>
+            <option value="">Vas</option>
+            <option value="">Ye jawani hai dewwani</option>
+            <OPTION value="">bhola</OPTION>
+            <OPTION value="">commando</OPTION>
+            <OPTION value="">Ae Dil Hai Muskil</OPTION>
+            <OPTION value="">Jab We Met</OPTION>
+            <OPTION value="">The Lion King</OPTION>
+        </select>
+    </div>
+    <ul class="showcase">
+        <li>
+            <div class="seat"></div>
+            <small>N/A</small>
+        </li>
+        <li>
+            <div class="seatselected"></div>
+            <small>selected</small>
+        </li>
+        <li>
+        <div class="seatoccupied"></div>
+        <small>seat occupied</small>
+        </li>
+    </ul>
+
+    <div class="container">
+        <div class="screen"></div>
+            <div class="row">
+                <div class="seatselected"></div>
+                <div class="seatoccupied"></div>
+                <div class="seatN/A"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+            </div>
+            <div class="row">
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+            </div>
+            <div class="row">
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+            </div>
+            <div class="row">
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+            </div>
+            <div class="row">
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+            </div>
+            <div class="row">
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+                <div class="seat"></div>
+            </div>  
+        
+    </div>
+
+    <p class="text">
+        You Have Select <span id="count">0</span> seats for price of <span id="total">0</span>
+    </p>
+
+    <script src="seat.js"></script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev Cineplex</title>
+  <!-- <link rel="stylesheet" href="movie.css"> -->
+   <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #0c0c0c;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f1f1f;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #ff4c29;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #ff4c29;
+}
+
+.icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+}
+
+/* Main Layout */
+.container {
+  display: flex;
+  padding: 30px 50px;
+  gap: 40px;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #1a1a1a;
+  padding: 20px;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  color: #ff4c29;
+}
+
+.filter-group {
+  margin-bottom: 20px;
+}
+
+.filter-group h3 {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #ff8552;
+}
+
+.filter-group label {
+  display: block;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+/* Movies Section */
+.movies-section {
+  flex: 1;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #ff4c29;
+  padding-bottom: 5px;
+  width: fit-content;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.movie-card {
+  background: #1f1f1f;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.movie-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px rgba(255, 76, 41, 0.4);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.info {
+  padding: 15px;
+}
+
+.info h3 {
+  color: #ff4c29;
+}
+
+.info p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #ff8552;
+}
+
+.btn {
+  background: #ff4c29;
+  color: #fff;
+  padding: 7px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff8552;
+}
+
+.trailer {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.trailer:hover {
+  color: #ff4c29;
+}
+   </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="top-bar">
+    <div class="logo">🎬 Dev Cineplex</div>
+    <nav>
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">Theaters</a></li>
+        <li><a href="#">News</a></li>
+      </ul>
+    </nav>
+    <div class="icons">
+      <img src="./picks/filter.png" class="icon" alt="Filter">
+      <img src="./picks/cart.jpg" class="icon" alt="Cart">
+      <img src="./picks/help.png" class="icon" alt="Help">
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Filter Movies</h2>
+      <div class="filter-group">
+        <h3>Categories</h3>
+        <label><input type="checkbox"> Adventure</label>
+        <label><input type="checkbox"> Comedy</label>
+        <label><input type="checkbox"> Gujarati</label>
+        <label><input type="checkbox"> Horror</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Language</h3>
+        <label><input type="checkbox"> English</label>
+        <label><input type="checkbox"> Gujarati</label>
+        <label><input type="checkbox"> Hindi</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Show Time</h3>
+        <label><input type="radio" name="time"> Morning</label>
+        <label><input type="radio" name="time"> Evening</label>
+        <label><input type="radio" name="time"> Night</label>
+      </div>
+    </aside>
+
+    <!-- Movies Section -->
+    <section class="movies-section">
+      <h2 class="section-title">🎞 Now Showing</h2>
+
+      <div class="movie-grid">
+        <div class="movie-card">
+          <img src="./picks/gujju 1.jpg" alt="Movie">
+          <div class="info">
+            <h3>Mithda Maheman</h3>
+            <p>Screen: Platinum</p>
+            <div class="actions">
+              <span class="price">₹150</span>
+              <a href="seat.html" class="btn">Book Now</a>
+              <a href="https://www.youtube.com/watch?v=otjMujunixg" target="_blank" class="trailer">▶ Trailer</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="./picks/gujju 3.jpg" alt="Movie">
+          <div class="info">
+            <h3>Raado</h3>
+            <p>Screen: Platinum</p>
+            <div class="actions">
+              <span class="price">₹250</span>
+              <a href="seat.html" class="btn">Book Now</a>
+              <a href="https://www.youtube.com/watch?v=Yw3VjIXdy74" target="_blank" class="trailer">▶ Trailer</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="./picks/kgf.jpg" alt="Movie">
+          <div class="info">
+            <h3>KGF</h3>
+            <p>Screen: Platinum</p>
+            <div class="actions">
+              <span class="price">₹300</span>
+              <a href="seat.html" class="btn">Book Now</a>
+              <a href="https://www.youtube.com/watch?v=qXgF-iJ_ezE" target="_blank" class="trailer">▶ Trailer</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="movie.js"></script>
+</body>
+</html>

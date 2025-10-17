@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>movie website</title>
+    <link rel="stylesheet" href="./movie.css" />
+</head>
+
+<body>
+    <section class="top-bar">
+        <div class="left-content">
+            <h1 class="title">Dev cineplex</h1>
+            <ul class="navigation">
+                <li><a href="#">home</a></li>
+                <li><a class="active" href="#">Movies</a></li>
+                <li><a href="#">Theaters</a></li>
+                <li><a href="#">News</a></li>
+            </ul>
+        </div>
+        <div class="right-content">
+            <img src="./picks/filter.png" class="filter">
+            <img src="./picks/cart.jpg" class="cart">
+            <img src="./picks/help.png" class="help">
+
+        </div>
+    </section>
+    <section class="main-content" style="display: flex;">
+        <div class="sidebar">
+            <form>
+                <div class="sidebar-grops">
+                    <h3 class="sg-title">categories</h3>
+                    <input type="checkbox" id="advanture" name="GUjrati" value="advanture">
+                    <label for="advanture">advanture</label><br>
+                    <input type="checkbox" id="comedy" name="GUjrati" value="comedy">
+                    <label for="comedy">comedy</label><br>
+                    <input type="checkbox" id="GUjrati" name="GUjrati" value="GUjrati">
+                    <label for="GUjrati">GUjrati</label><br>
+                    <input type="checkbox" id="horror" name="GUjrati" value="horror">
+                    <label for="horror">horror</label><br>
+                </div>
+                <div class="sidebar-grops">
+                    <h3 class="sg-title">Language</h3>
+                    <input type="checkbox" id="english" name="english" value="english">
+                    <label for="english">english</label><br>
+                    <input type="checkbox" id="GUjrati" name="GUjrati" value="GUjrati">
+                    <label for="GUjrati">GUjrati</label><br>
+                    <input type="checkbox" id="Hindi" name="GUjrati" value="Hindi">
+                    <label for="Hindi">Hindi</label><br>
+                </div>
+                <div class="sidebar-grops">
+                    <h3 class="sg-title">Time</h3>
+                    <input type="radio" id="Morning" name="Time" value="Morning">
+                    <label for="advanture">Morning</label><br>
+                    <input type="radio" id="Evening" name="Time" value="Evening">
+                    <label for="advanture">Evening</label><br>
+                    <input type="radio" id="Night" name="Time" value="Night">
+                    <label for="advanture">Night</label><br>
+                </div>
+            </form>
+        </div>
+        <div class="movies-container"></div>
+        <div class="upcoming-img-box">
+            <img src="./picks/gujju 1.jpg" alt="" style="height: 300px; width: 700px;">
+            <p class="upcoming-title">UpComing Movie</p>
+            <a href="seat.html" class="button">Book Now</a>
+            <a href="https://www.youtube.com/watch?v=UzjxOaLMfoM" class="button-alt-button">Play Trailer</a>
+        </div>
+        <!-- <div class="current-movies"> -->
+
+        <div class="current-movies">
+            <div class="cm-img-box">
+                <img src="./picks/gujju 2.jpg" alt="" style="height: 300px; width: 700px;">
+                <h3 class="movietitle">Mithda Maheman</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">150</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=otjMujunixg" class="button-alt-button">Play Trailer</a>
+
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/gujju 3.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Raado</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">250</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=Yw3VjIXdy74" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/gujju 4.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Thai Jase</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">300</h2>
+                    <a href="seat.html" clacm-img-boss="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=aev_Nu7vqhI" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/gujju 5.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Nadi DOsh</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">170</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=LSkyUydaVxo" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/adv movie1.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Pathan</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">450</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=vqu4z34wENw" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/add movie 2.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Bramhastra</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">200</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=BUjXzrgntcY" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/adv movie3.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Tiger 3</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">180</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=vEjTUDjjU6A" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/advmovie4.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">War</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">300</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=tQ0mzXRk-oM" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/his 1.webp" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Manikarnika</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">290</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=eBw8SPPvGXQ" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/jumanji 1.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Jumanji</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">240</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=Hled-wtSchc" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/his 2.webp" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Pani pat</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">230</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=zpXnmy-6w1g" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/his 3.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Tanhaji</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">320</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=cffAGIYTEHU" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/his 4.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Keshri</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">150</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=JFP24D15_XM" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/his5.webp" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Padmavati</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">289</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=i5QaHjZQwcI" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/holly movie2.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Loard Of Elvish</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">235</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=wBDLRvjHVOY" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/holly movie 3.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">JOurney of Forbiden Walley</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">325</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=IkZrMbrteHE" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/holly movie 5.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">MOnstor Of War</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">160</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=WHUXWDWgAVM" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/thrill1.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Thriller</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">290</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=9cMIarrxLGs" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/thrril2.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">The Girl On The Train</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">99</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=y5yk-HGqKmM" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/thrril3.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">The Walk</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">199</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=4W6byFcD5uE" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/thrril4.webp" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Moving House</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">299</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=HCAaonjgDEA" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+
+            <div class="cm-img-box">
+                <img src="./picks/thrril5.png" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">The Calling</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=bpvMwtYU9PE" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/kabir.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">kabir singh</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/Kalki.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Kalki</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/kantra.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">kantra</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/kgf.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">kgf</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/lagan.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">lagan</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/lk.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">PK</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/m m.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Munna Michel</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/marjawan.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">marjawan</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/mufasa.jpg" style="height: 300px; width:700px">
+                <h3 class="movietitle">Mufasa</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/rabata.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Rabata</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/raees.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Raees</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/ramleela.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Ram Leela</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/uri.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">URI</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/vash.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">vash</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/yjhd.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Ye jawani hai dewwani</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/bhola.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">bhola</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=bpvMwtYU9PE" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/COMMANDO.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">commando</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=bpvMwtYU9PE" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/ae dhm.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Ae Dil Hai Mushkil</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=bpvMwtYU9PE" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/jab we met.jpg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">Jab We Met</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=bpvMwtYU9PE" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+            <div class="cm-img-box">
+                <img src="./picks/lion.jpeg" alt="" style="height: 300px; width:700px">
+                <h3 class="movietitle">The Lion King</h3>
+                <p class="screen-name">screen : Platinum</p>
+                <div class="booking">
+                    <h2 class="price">193</h2>
+                    <a href="seat.html" class="btn">Buy Tickets</a>
+                    <a href="https://www.youtube.com/watch?v=bpvMwtYU9PE" class="button-alt-button">Play Trailer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
